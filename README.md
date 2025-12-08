@@ -47,7 +47,6 @@ This application helps users **track income, expenses, categories, and spending 
 ---
 
 ## 📸 Screenshots  
-*(Replace these links with your actual screenshots)*
 
 ### 🏠 Dashboard
 ![Dashboard Screenshot](images/Dashboard.png)
