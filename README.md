@@ -7,14 +7,14 @@ This application helps users **track income, expenses, categories, and spending 
 ## 🚀 Features
 
 ### 🌟 Core Features
-- Add Income & Expense transactions  
-- Categorize each transaction  
-- Auto-calculated **Balance, Total Income & Total Expense**  
-- Delete transactions  
-- All data saved automatically using **localStorage**  
-- Filter transactions by:
-  - Income / Expense
-  - Category
+- ➕ Add **Income** & **Expense** transactions  
+- 🏷️ Categorize each transaction (Food, Travel, Shopping, Rent, etc.)  
+- 📌 Filter by **type** and **category**  
+- 🔢 Auto-calculated **Balance**, **Total Income**, and **Total Expense**  
+- ❌ Delete individual transactions  
+- 🔄 **Reset All Data** button with a custom modal confirmation  
+- 💾 All data saved automatically using **localStorage**  
+- 🎨 Clean, modern, fully responsive UI  
 
 ---
 
@@ -46,14 +46,18 @@ This application helps users **track income, expenses, categories, and spending 
 
 ---
 
-## 📸 Screenshots  
+## 📸 Screenshots
 
-### 🏠 Dashboard
+###  Dashboard – Summary Cards & Add Transaction
 ![Dashboard Screenshot](images/Dashboard.png)
 
-### ➕ Add Transaction
+---
+
+###  Transactions – List of All Entries
 ![Add Transaction Screenshot](images/transactions.png)
 
-### 📊 Spending Overview Chart
+---
+
+###  Spending Overview – Category-wise Analytics
 ![Chart Screenshot](images/chart.png)
 
