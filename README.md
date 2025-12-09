@@ -63,3 +63,55 @@ Displays all income and expense entries with category, date, amount, and delete 
 ### 📊 Spending Overview – Category-wise Analytics
 A dynamic Chart.js doughnut chart that visualizes expenses across categories.
 ![Chart Screenshot](images/chart.png)
+
+---
+## 🧠 How It Works
+
+### 1️⃣ Add a Transaction
+- Enter a title, amount, type (Income/Expense), category, and date.
+- Click **Add**.
+- The transaction instantly appears in the list.
+
+### 2️⃣ Automatic Calculations
+- The app updates:
+  - 💰 Balance  
+  - 📈 Total Income  
+  - 📉 Total Expense  
+- Values change live with every transaction you add or delete.
+
+### 3️⃣ Smart Data Storage
+- All transactions are saved using **localStorage**.
+- 🔄 Data stays safe even after a page refresh.
+- No backend required.
+
+### 4️⃣ Filtering System
+- Filter by:
+  - Income  
+  - Expense  
+  - Category  
+- The list updates instantly based on your selection.
+
+### 5️⃣ Spending Analytics Chart
+- A Chart.js doughnut chart visualizes:
+  - Food  
+  - Travel  
+  - Rent  
+  - Shopping  
+  - General  
+  - Others  
+- Chart updates automatically whenever you add or delete transactions.
+
+### 6️⃣ Delete a Transaction
+- Click ❌ on any entry.
+- Summary cards and chart update immediately.
+
+### 7️⃣ Reset All Data
+- Click **Reset All Data** → A custom confirmation modal appears.
+- On **Yes**, everything is cleared:
+  - Transactions  
+  - Summary  
+  - Chart  
+  - localStorage  
+- A toast message shows “Data reset successfully”.
+
+
