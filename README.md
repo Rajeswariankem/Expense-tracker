@@ -48,16 +48,18 @@ This application helps users **track income, expenses, categories, and spending 
 
 ## 📸 Screenshots
 
-###  Dashboard – Summary Cards & Add Transaction
+### 🏠 Dashboard – Summary Cards & Add Transaction
+A clean overview showing your balance, total income, total expenses, and the transaction input form.
 ![Dashboard Screenshot](images/Dashboard.png)
 
 ---
 
-###  Transactions – List of All Entries
+### 📋 Transactions – List of All Entries
+Displays all income and expense entries with category, date, amount, and delete option.
 ![Add Transaction Screenshot](images/transactions.png)
 
 ---
 
-###  Spending Overview – Category-wise Analytics
+### 📊 Spending Overview – Category-wise Analytics
+A dynamic Chart.js doughnut chart that visualizes expenses across categories.
 ![Chart Screenshot](images/chart.png)
-
